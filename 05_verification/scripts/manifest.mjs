@@ -6,7 +6,7 @@ import { readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { ROOT } from "../../03_reference/scripts/svg_tools.mjs";
 
-const SKIP = new Set(["node_modules", ".vite", "MANIFEST.sha256"]);
+const SKIP = new Set(["node_modules", ".vite", ".git", "MANIFEST.sha256"]);
 const files = [];
 const walk = (dir) => {
   for (const name of readdirSync(dir).sort()) {
