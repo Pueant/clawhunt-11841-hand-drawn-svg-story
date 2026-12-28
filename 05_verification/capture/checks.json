@@ -1,0 +1,440 @@
+{
+  "browser": "Chrome/159.0.8154.113",
+  "viewport": [
+    1440,
+    900
+  ],
+  "distDir": "03_reference/dist",
+  "passed": 22,
+  "total": 22,
+  "results": [
+    {
+      "id": "F01",
+      "name": "strokes appear in storyboard order (beat 1 → 2 → 3, nothing of later beats)",
+      "pass": true,
+      "detail": {
+        "p01": {
+          "1": [
+            0.846969,
+            0.6372610000000001,
+            0,
+            0.29152500000000003
+          ],
+          "2": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "3": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "p032": {
+          "beat1": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "beat2partial": 12
+        },
+        "p055": {
+          "beat4": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "F01b",
+      "name": "mid-beat, some strokes are partially drawn (eased, not popping)",
+      "pass": true,
+      "detail": {
+        "partialStrokes": 10
+      }
+    },
+    {
+      "id": "F01c",
+      "name": "strokes and washes of a later beat stay invisible until it starts",
+      "pass": true,
+      "detail": {
+        "lateFill": true,
+        "hiddenLate": true
+      }
+    },
+    {
+      "id": "F02",
+      "name": "while the stage travels in, the far layer trails behind the near one; nothing trails once pinned",
+      "pass": true,
+      "detail": {
+        "entering": {
+          "far": 48,
+          "mid": 30,
+          "near": 9.000000000000002,
+          "front": 0
+        },
+        "pinned": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "F02b",
+      "name": "scrolling on moves near layers further right than far ones (depth-scaled drift)",
+      "pass": true,
+      "detail": {
+        "depth": [
+          0.2,
+          0.5,
+          0.85,
+          1
+        ],
+        "dx": [
+          21.6,
+          54,
+          91.79999999999998,
+          108
+        ]
+      }
+    },
+    {
+      "id": "F02c",
+      "name": "pointer parallax: pointer left of centre shifts far layers less than near ones, all negative",
+      "pass": true,
+      "detail": {
+        "dx": [
+          -2.4000000000000004,
+          -6,
+          -10.200000000000003,
+          -12
+        ]
+      }
+    },
+    {
+      "id": "F03",
+      "name": "at least four kinds of micro-motion run while the stage is on screen",
+      "pass": true,
+      "detail": [
+        "rain-fall",
+        "sway",
+        "ripple-out",
+        "steam-rise",
+        "drip"
+      ]
+    },
+    {
+      "id": "F03b",
+      "name": "micro-motion is paused when the stage leaves the screen",
+      "pass": true,
+      "detail": {
+        "runningOffScreen": 0
+      }
+    },
+    {
+      "id": "F09",
+      "name": "near strokes boil through three frames at 8 fps (7–9 changes per second); far strokes never move",
+      "pass": true,
+      "detail": {
+        "nearFrames": 3,
+        "farFrames": 1,
+        "changesIn1s": 8
+      }
+    },
+    {
+      "id": "F04",
+      "name": "replay restarts from an empty frame and completes every stroke in 4300 ms ± 60",
+      "pass": true,
+      "detail": {
+        "maxProgressRightAfterClick": "0.043",
+        "replayDoneMs": 4316,
+        "complete": "60/60"
+      }
+    },
+    {
+      "id": "F05",
+      "name": "skip scrolls to the finished picture (progress 1, every stroke complete)",
+      "pass": true,
+      "detail": {
+        "beforeSkip": 0.35,
+        "afterSkip": {
+          "progress": 1,
+          "complete": 60,
+          "strokes": 60
+        }
+      }
+    },
+    {
+      "id": "F07",
+      "name": "Tab reaches the scene links; Enter on the third link jumps to scene 3, focuses it and updates the hash",
+      "pass": true,
+      "detail": {
+        "link": "03立夏 · 溪桥荷风",
+        "focusedSection": "scene-3",
+        "hash": "#scene=3",
+        "progress": 1,
+        "inView": true
+      }
+    },
+    {
+      "id": "F08",
+      "name": "a shared link #scene=2 opens with scene 2 finished, pinned and focused",
+      "pass": true,
+      "detail": {
+        "progress": 1,
+        "complete": 59,
+        "strokes": 59,
+        "top": -0.4375,
+        "focused": "scene-2"
+      }
+    },
+    {
+      "id": "F10",
+      "name": "the caption band sits below the frame (no overlap) at a readable size in every scene",
+      "pass": true,
+      "detail": [
+        {
+          "frameBottom": -2836,
+          "captionTop": -2836,
+          "captionFontSize": 16.32
+        },
+        {
+          "frameBottom": 764,
+          "captionTop": 764,
+          "captionFontSize": 16.32
+        },
+        {
+          "frameBottom": 1664,
+          "captionTop": 1664,
+          "captionFontSize": 16.32
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "name": "line weights in the page are the three token tiers (far / mid / near)",
+      "pass": true,
+      "detail": {
+        "strokeWidthPx": [
+          2,
+          3,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "id": "F11",
+      "name": "1:1 mode renders a square frame and keeps every subject inside the visible centre (no crop)",
+      "pass": true,
+      "detail": {
+        "width": 764,
+        "height": 764,
+        "pressed": "true",
+        "visible": [
+          350,
+          1250
+        ],
+        "subjects": [
+          [
+            "茶桌",
+            711,
+            1132
+          ],
+          [
+            "石钵",
+            499,
+            701
+          ],
+          [
+            "红灯笼",
+            904,
+            990
+          ],
+          [
+            "茶的热气",
+            846,
+            883
+          ],
+          [
+            "檐水",
+            437,
+            1003
+          ]
+        ],
+        "inside": true
+      }
+    },
+    {
+      "id": "F12",
+      "name": "the page paints the feTurbulence paper grain (visible alpha variation)",
+      "pass": true,
+      "detail": {
+        "hasTurbulence": true,
+        "meanAlpha": 11.47,
+        "stdAlpha": 2.84
+      }
+    },
+    {
+      "id": "F06",
+      "name": "reduced motion: no running animation, strokes never boil, layers untransformed, stage not sticky",
+      "pass": true,
+      "detail": {
+        "running": 0,
+        "dStable": true,
+        "position": "static",
+        "scrollHeight": 4006
+      }
+    },
+    {
+      "id": "F06b",
+      "name": "reduced motion: every scene is fully drawn without scrolling and lists its four beats as text",
+      "pass": true,
+      "detail": [
+        {
+          "complete": "60/60",
+          "lists": 4,
+          "transforms": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "complete": "59/59",
+          "lists": 4,
+          "transforms": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "complete": "46/46",
+          "lists": 4,
+          "transforms": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F15",
+      "name": "exactly three scenes with twelve beats between them",
+      "pass": true,
+      "detail": {
+        "scenes": 3
+      }
+    },
+    {
+      "id": "Q05",
+      "name": "external requests: none",
+      "pass": true,
+      "detail": {
+        "requests": [
+          "/index.html",
+          "/assets/index-DMfUjRQn.js",
+          "/assets/index-sMeu4nPs.css",
+          "/scenes/scene_lichun.svg",
+          "data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1600'%20height%3D'900'%3E%3Cfilter%20id%3D'p'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%3E%3CfeTurbulence%20type%3D'fractalNoise'%20baseFrequency%3D'0.9'%20numOctaves%3D'2'%20seed%3D'7'%2F%3E%3CfeColorMatrix%20type%3D'matrix'%20values%3D'0%200%200%200%200.420%200%200%200%200%200.361%200%200%200%200%200.278%200%200%200%200.09%200'%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D'1600'%20height%3D'900'%20filter%3D'url(%23p)'%2F%3E%3C%2Fsvg%3E",
+          "/scenes/scene_guyu.svg",
+          "/scenes/scene_lixia.svg",
+          "/index.html?case=hash",
+          "/assets/index-DMfUjRQn.js",
+          "/assets/index-sMeu4nPs.css",
+          "/scenes/scene_lichun.svg",
+          "data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1600'%20height%3D'900'%3E%3Cfilter%20id%3D'p'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%3E%3CfeTurbulence%20type%3D'fractalNoise'%20baseFrequency%3D'0.9'%20numOctaves%3D'2'%20seed%3D'7'%2F%3E%3CfeColorMatrix%20type%3D'matrix'%20values%3D'0%200%200%200%200.420%200%200%200%200%200.361%200%200%200%200%200.278%200%200%200%200.09%200'%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D'1600'%20height%3D'900'%20filter%3D'url(%23p)'%2F%3E%3C%2Fsvg%3E",
+          "/scenes/scene_guyu.svg",
+          "/scenes/scene_lixia.svg",
+          "/index.html?case=reduced",
+          "/assets/index-DMfUjRQn.js",
+          "/assets/index-sMeu4nPs.css",
+          "/scenes/scene_lichun.svg",
+          "data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1600'%20height%3D'900'%3E%3Cfilter%20id%3D'p'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%3E%3CfeTurbulence%20type%3D'fractalNoise'%20baseFrequency%3D'0.9'%20numOctaves%3D'2'%20seed%3D'7'%2F%3E%3CfeColorMatrix%20type%3D'matrix'%20values%3D'0%200%200%200%200.420%200%200%200%200%200.361%200%200%200%200%200.278%200%200%200%200.09%200'%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D'1600'%20height%3D'900'%20filter%3D'url(%23p)'%2F%3E%3C%2Fsvg%3E",
+          "/scenes/scene_guyu.svg",
+          "/scenes/scene_lixia.svg"
+        ],
+        "external": []
+      }
+    },
+    {
+      "id": "LOG",
+      "name": "console errors / failed requests",
+      "pass": true,
+      "detail": []
+    }
+  ]
+}

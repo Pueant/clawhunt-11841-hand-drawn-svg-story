@@ -1,0 +1,10 @@
+# dependencies
+03_reference/node_modules/
+
+# build cache
+03_reference/.vite/
+
+# editor / OS
+.DS_Store
+Thumbs.db
+*.log

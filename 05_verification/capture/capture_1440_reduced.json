@@ -1,0 +1,471 @@
+{
+  "browser": "Chrome/159.0.8154.113",
+  "viewport": [
+    1440,
+    900
+  ],
+  "reduced": true,
+  "square": false,
+  "url": "http://127.0.0.1:56778/index.html",
+  "firstRenderMs": 120,
+  "lcp": {
+    "ms": 108,
+    "size": 80550,
+    "element": "h1",
+    "url": null
+  },
+  "paint": {
+    "first-paint": 108,
+    "first-contentful-paint": 108
+  },
+  "requests": [
+    "/index.html",
+    "/assets/index-DMfUjRQn.js",
+    "/assets/index-sMeu4nPs.css",
+    "/scenes/scene_lichun.svg",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1600'%20height%3D'900'%3E%3Cfilter%20id%3D'p'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%3E%3CfeTurbulence%20type%3D'fractalNoise'%20baseFrequency%3D'0.9'%20numOctaves%3D'2'%20seed%3D'7'%2F%3E%3CfeColorMatrix%20type%3D'matrix'%20values%3D'0%200%200%200%200.420%200%200%200%200%200.361%200%200%200%200%200.278%200%200%200%200.09%200'%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D'1600'%20height%3D'900'%20filter%3D'url(%23p)'%2F%3E%3C%2Fsvg%3E",
+    "/scenes/scene_guyu.svg",
+    "/scenes/scene_lixia.svg"
+  ],
+  "externalRequests": 0,
+  "consoleErrors": [],
+  "positions": [
+    {
+      "name": "hero",
+      "target": 0,
+      "file": "05_verification/capture/page_hero_reduced.png",
+      "scrollY": 0,
+      "progress": 1,
+      "beat": 4,
+      "beatTitle": "新芽",
+      "drawn": 60,
+      "complete": 60,
+      "partial": 0,
+      "travel": 0.6444,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "animations": 0,
+      "caption": "日出立春。太阳先到，云从谷里漫上来。远山远山醒来，三层山脊由淡到浓。梯田梯田一层层铺开，茶寮落在半坡。新芽新茶抽芽，两只鸟掠过——春山的第一批茶，就在这一枝上。"
+    },
+    {
+      "name": "scene1_beat2",
+      "target": {
+        "scene": 0,
+        "p": 0.32
+      },
+      "file": "05_verification/capture/page_scene1_beat2_reduced.png",
+      "scrollY": 568,
+      "progress": 1,
+      "beat": 4,
+      "beatTitle": "新芽",
+      "drawn": 60,
+      "complete": 60,
+      "partial": 0,
+      "travel": 0.0133,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "animations": 0,
+      "caption": "日出立春。太阳先到，云从谷里漫上来。远山远山醒来，三层山脊由淡到浓。梯田梯田一层层铺开，茶寮落在半坡。新芽新茶抽芽，两只鸟掠过——春山的第一批茶，就在这一枝上。"
+    },
+    {
+      "name": "scene1_beat3",
+      "target": {
+        "scene": 0,
+        "p": 0.55
+      },
+      "file": "05_verification/capture/page_scene1_beat3_reduced.png",
+      "scrollY": 568,
+      "progress": 1,
+      "beat": 4,
+      "beatTitle": "新芽",
+      "drawn": 60,
+      "complete": 60,
+      "partial": 0,
+      "travel": 0.0133,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "animations": 0,
+      "caption": "日出立春。太阳先到，云从谷里漫上来。远山远山醒来，三层山脊由淡到浓。梯田梯田一层层铺开，茶寮落在半坡。新芽新茶抽芽，两只鸟掠过——春山的第一批茶，就在这一枝上。"
+    },
+    {
+      "name": "scene1_done",
+      "target": {
+        "scene": 0,
+        "p": 1
+      },
+      "file": "05_verification/capture/page_scene1_done_reduced.png",
+      "scrollY": 568,
+      "progress": 1,
+      "beat": 4,
+      "beatTitle": "新芽",
+      "drawn": 60,
+      "complete": 60,
+      "partial": 0,
+      "travel": 0.0133,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "animations": 0,
+      "caption": "日出立春。太阳先到，云从谷里漫上来。远山远山醒来，三层山脊由淡到浓。梯田梯田一层层铺开，茶寮落在半坡。新芽新茶抽芽，两只鸟掠过——春山的第一批茶，就在这一枝上。"
+    },
+    {
+      "name": "scene2_beat6",
+      "target": {
+        "scene": 1,
+        "p": 0.32
+      },
+      "file": "05_verification/capture/page_scene2_beat6_reduced.png",
+      "scrollY": 1467,
+      "progress": 1,
+      "beat": 8,
+      "beatTitle": "涟漪",
+      "drawn": 59,
+      "complete": 59,
+      "partial": 0,
+      "travel": 0.0133,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "animations": 0,
+      "caption": "落雨谷雨。雨落屋檐，远山退成一道淡影。檐下檐下有竹，竹叶被雨压低；灯笼亮着。一杯茶一杯茶放在桌上，热气慢慢升起来。涟漪檐水滴进盆里，涟漪一圈一圈散开。"
+    },
+    {
+      "name": "scene2_beat7",
+      "target": {
+        "scene": 1,
+        "p": 0.55
+      },
+      "file": "05_verification/capture/page_scene2_beat7_reduced.png",
+      "scrollY": 1467,
+      "progress": 1,
+      "beat": 8,
+      "beatTitle": "涟漪",
+      "drawn": 59,
+      "complete": 59,
+      "partial": 0,
+      "travel": 0.0133,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "animations": 0,
+      "caption": "落雨谷雨。雨落屋檐，远山退成一道淡影。檐下檐下有竹，竹叶被雨压低；灯笼亮着。一杯茶一杯茶放在桌上，热气慢慢升起来。涟漪檐水滴进盆里，涟漪一圈一圈散开。"
+    },
+    {
+      "name": "scene2_done",
+      "target": {
+        "scene": 1,
+        "p": 1
+      },
+      "file": "05_verification/capture/page_scene2_done_reduced.png",
+      "scrollY": 1467,
+      "progress": 1,
+      "beat": 8,
+      "beatTitle": "涟漪",
+      "drawn": 59,
+      "complete": 59,
+      "partial": 0,
+      "travel": 0.0133,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "animations": 0,
+      "caption": "落雨谷雨。雨落屋檐，远山退成一道淡影。檐下檐下有竹，竹叶被雨压低；灯笼亮着。一杯茶一杯茶放在桌上，热气慢慢升起来。涟漪檐水滴进盆里，涟漪一圈一圈散开。"
+    },
+    {
+      "name": "scene3_beat10",
+      "target": {
+        "scene": 2,
+        "p": 0.32
+      },
+      "file": "05_verification/capture/page_scene3_beat10_reduced.png",
+      "scrollY": 2367,
+      "progress": 1,
+      "beat": 12,
+      "beatTitle": "荷风",
+      "drawn": 46,
+      "complete": 46,
+      "partial": 0,
+      "travel": 0.0133,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "animations": 0,
+      "caption": "初晴立夏。天放晴，蜻蜓先飞过溪面。石桥石拱桥把两岸连起来，桥石一块块显出来。溪水溪水从桥下过，五道水纹往后流。荷风荷叶田田，荷花初开，芦苇轻摇——夏天从这一朵开始。"
+    },
+    {
+      "name": "scene3_beat11",
+      "target": {
+        "scene": 2,
+        "p": 0.55
+      },
+      "file": "05_verification/capture/page_scene3_beat11_reduced.png",
+      "scrollY": 2367,
+      "progress": 1,
+      "beat": 12,
+      "beatTitle": "荷风",
+      "drawn": 46,
+      "complete": 46,
+      "partial": 0,
+      "travel": 0.0133,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "animations": 0,
+      "caption": "初晴立夏。天放晴，蜻蜓先飞过溪面。石桥石拱桥把两岸连起来，桥石一块块显出来。溪水溪水从桥下过，五道水纹往后流。荷风荷叶田田，荷花初开，芦苇轻摇——夏天从这一朵开始。"
+    },
+    {
+      "name": "scene3_done",
+      "target": {
+        "scene": 2,
+        "p": 1
+      },
+      "file": "05_verification/capture/page_scene3_done_reduced.png",
+      "scrollY": 2367,
+      "progress": 1,
+      "beat": 12,
+      "beatTitle": "荷风",
+      "drawn": 46,
+      "complete": 46,
+      "partial": 0,
+      "travel": 0.0133,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "animations": 0,
+      "caption": "初晴立夏。天放晴，蜻蜓先飞过溪面。石桥石拱桥把两岸连起来，桥石一块块显出来。溪水溪水从桥下过，五道水纹往后流。荷风荷叶田田，荷花初开，芦苇轻摇——夏天从这一朵开始。"
+    }
+  ]
+}

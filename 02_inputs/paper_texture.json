@@ -1,0 +1,10 @@
+{
+  "filter": "feTurbulence",
+  "type": "fractalNoise",
+  "baseFrequency": 0.9,
+  "numOctaves": 2,
+  "seed": 7,
+  "grain": "#6B5C47",
+  "alpha": 0.09,
+  "$comment": "Parameters of the paper grain. The generator writes them into every scene SVG as <filter id=\"paper\">; the page builds the same grain as a CSS background from this file so frames of any aspect ratio blend into the page."
+}

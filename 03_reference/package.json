@@ -1,0 +1,27 @@
+{
+  "name": "chunshan-solar-terms",
+  "private": true,
+  "version": "1.0.0",
+  "description": "春山茶事 · 三个节气的手绘叙事页 — reference solution for a Visual Coding hand-drawn SVG animation task",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync:scenes": "node scripts/sync_scenes.mjs",
+    "check:sizes": "node scripts/check_sizes.mjs",
+    "check:strokes": "node scripts/check_strokes.mjs",
+    "check:colors": "node scripts/check_colors.mjs",
+    "check:safe": "node scripts/check_safe_area.mjs",
+    "check": "npm run sync:scenes && npm run check:sizes && npm run check:strokes && npm run check:colors && npm run check:safe",
+    "test": "node --test",
+    "typecheck": "tsc --noEmit",
+    "dev": "npm run sync:scenes && vite",
+    "build": "npm run sync:scenes && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  }
+}

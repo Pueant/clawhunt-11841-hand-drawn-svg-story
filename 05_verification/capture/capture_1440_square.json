@@ -1,0 +1,471 @@
+{
+  "browser": "Chrome/159.0.8154.113",
+  "viewport": [
+    1440,
+    900
+  ],
+  "reduced": false,
+  "square": true,
+  "url": "http://127.0.0.1:56826/index.html",
+  "firstRenderMs": 134,
+  "lcp": {
+    "ms": 112,
+    "size": 80550,
+    "element": "h1",
+    "url": null
+  },
+  "paint": {
+    "first-paint": 112,
+    "first-contentful-paint": 112
+  },
+  "requests": [
+    "/index.html",
+    "/assets/index-DMfUjRQn.js",
+    "/assets/index-sMeu4nPs.css",
+    "/scenes/scene_lichun.svg",
+    "data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1600'%20height%3D'900'%3E%3Cfilter%20id%3D'p'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%3E%3CfeTurbulence%20type%3D'fractalNoise'%20baseFrequency%3D'0.9'%20numOctaves%3D'2'%20seed%3D'7'%2F%3E%3CfeColorMatrix%20type%3D'matrix'%20values%3D'0%200%200%200%200.420%200%200%200%200%200.361%200%200%200%200%200.278%200%200%200%200.09%200'%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D'1600'%20height%3D'900'%20filter%3D'url(%23p)'%2F%3E%3C%2Fsvg%3E",
+    "/scenes/scene_guyu.svg",
+    "/scenes/scene_lixia.svg"
+  ],
+  "externalRequests": 0,
+  "consoleErrors": [],
+  "positions": [
+    {
+      "name": "hero",
+      "target": 0,
+      "file": "05_verification/capture/page_hero_square.png",
+      "scrollY": 0,
+      "progress": 0,
+      "beat": 1,
+      "beatTitle": "日出",
+      "drawn": 0,
+      "complete": 0,
+      "partial": 0,
+      "travel": 0.6444,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": -12,
+          "y": 61.86666666666668
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": -30,
+          "y": 38.66666666666667
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": -51,
+          "y": 11.600000000000003
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": -60,
+          "y": 0
+        }
+      ],
+      "animations": 3,
+      "caption": "立春。太阳先到，云从谷里漫上来。"
+    },
+    {
+      "name": "scene1_beat2",
+      "target": {
+        "scene": 0,
+        "p": 0.32
+      },
+      "file": "05_verification/capture/page_scene1_beat2_square.png",
+      "scrollY": 994,
+      "progress": 0.32,
+      "beat": 2,
+      "beatTitle": "远山",
+      "drawn": 16,
+      "complete": 4,
+      "partial": 12,
+      "travel": 0,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": -4.319999999999999,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": -10.799999999999999,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": -18.36,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": -21.599999999999998,
+          "y": 0
+        }
+      ],
+      "animations": 3,
+      "caption": "远山醒来，三层山脊由淡到浓。"
+    },
+    {
+      "name": "scene1_beat3",
+      "target": {
+        "scene": 0,
+        "p": 0.55
+      },
+      "file": "05_verification/capture/page_scene1_beat3_square.png",
+      "scrollY": 1615,
+      "progress": 0.55,
+      "beat": 3,
+      "beatTitle": "梯田",
+      "drawn": 38,
+      "complete": 26,
+      "partial": 12,
+      "travel": 0,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": -4.319999999999999,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": -10.799999999999999,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": -18.36,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": -21.599999999999998,
+          "y": 0
+        }
+      ],
+      "animations": 3,
+      "caption": "梯田一层层铺开，茶寮落在半坡。"
+    },
+    {
+      "name": "scene1_done",
+      "target": {
+        "scene": 0,
+        "p": 1
+      },
+      "file": "05_verification/capture/page_scene1_done_square.png",
+      "scrollY": 2830,
+      "progress": 1,
+      "beat": 4,
+      "beatTitle": "新芽",
+      "drawn": 60,
+      "complete": 60,
+      "partial": 0,
+      "travel": 0,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": -4.319999999999999,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": -10.799999999999999,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": -18.36,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": -21.599999999999998,
+          "y": 0
+        }
+      ],
+      "animations": 3,
+      "caption": "新茶抽芽，两只鸟掠过——春山的第一批茶，就在这一枝上。"
+    },
+    {
+      "name": "scene2_beat6",
+      "target": {
+        "scene": 1,
+        "p": 0.32
+      },
+      "file": "05_verification/capture/page_scene2_beat6_square.png",
+      "scrollY": 4594,
+      "progress": 0.32,
+      "beat": 6,
+      "beatTitle": "檐下",
+      "drawn": 23,
+      "complete": 13,
+      "partial": 10,
+      "travel": 0,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": -4.319999999999999,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": -10.799999999999999,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": -18.36,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": -21.599999999999998,
+          "y": 0
+        }
+      ],
+      "animations": 15,
+      "caption": "檐下有竹，竹叶被雨压低；灯笼亮着。"
+    },
+    {
+      "name": "scene2_beat7",
+      "target": {
+        "scene": 1,
+        "p": 0.55
+      },
+      "file": "05_verification/capture/page_scene2_beat7_square.png",
+      "scrollY": 5215,
+      "progress": 0.55,
+      "beat": 7,
+      "beatTitle": "一杯茶",
+      "drawn": 44,
+      "complete": 36,
+      "partial": 8,
+      "travel": 0,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": -4.319999999999999,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": -10.799999999999999,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": -18.36,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": -21.599999999999998,
+          "y": 0
+        }
+      ],
+      "animations": 15,
+      "caption": "一杯茶放在桌上，热气慢慢升起来。"
+    },
+    {
+      "name": "scene2_done",
+      "target": {
+        "scene": 1,
+        "p": 1
+      },
+      "file": "05_verification/capture/page_scene2_done_square.png",
+      "scrollY": 6430,
+      "progress": 1,
+      "beat": 8,
+      "beatTitle": "涟漪",
+      "drawn": 59,
+      "complete": 59,
+      "partial": 0,
+      "travel": 0,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": -4.319999999999999,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": -10.799999999999999,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": -18.36,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": -21.599999999999998,
+          "y": 0
+        }
+      ],
+      "animations": 15,
+      "caption": "檐水滴进盆里，涟漪一圈一圈散开。"
+    },
+    {
+      "name": "scene3_beat10",
+      "target": {
+        "scene": 2,
+        "p": 0.32
+      },
+      "file": "05_verification/capture/page_scene3_beat10_square.png",
+      "scrollY": 8194,
+      "progress": 0.32,
+      "beat": 10,
+      "beatTitle": "石桥",
+      "drawn": 10,
+      "complete": 7,
+      "partial": 3,
+      "travel": 0,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": -4.319999999999999,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": -10.799999999999999,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": -18.36,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": -21.599999999999998,
+          "y": 0
+        }
+      ],
+      "animations": 10,
+      "caption": "石拱桥把两岸连起来，桥石一块块显出来。"
+    },
+    {
+      "name": "scene3_beat11",
+      "target": {
+        "scene": 2,
+        "p": 0.55
+      },
+      "file": "05_verification/capture/page_scene3_beat11_square.png",
+      "scrollY": 8815,
+      "progress": 0.55,
+      "beat": 11,
+      "beatTitle": "溪水",
+      "drawn": 22,
+      "complete": 15,
+      "partial": 7,
+      "travel": 0,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": -4.319999999999999,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": -10.799999999999999,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": -18.36,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": -21.599999999999998,
+          "y": 0
+        }
+      ],
+      "animations": 10,
+      "caption": "溪水从桥下过，五道水纹往后流。"
+    },
+    {
+      "name": "scene3_done",
+      "target": {
+        "scene": 2,
+        "p": 1
+      },
+      "file": "05_verification/capture/page_scene3_done_square.png",
+      "scrollY": 10030,
+      "progress": 1,
+      "beat": 12,
+      "beatTitle": "荷风",
+      "drawn": 46,
+      "complete": 46,
+      "partial": 0,
+      "travel": 0,
+      "layers": [
+        {
+          "layer": "far",
+          "depth": 0.2,
+          "x": -4.319999999999999,
+          "y": 0
+        },
+        {
+          "layer": "mid",
+          "depth": 0.5,
+          "x": -10.799999999999999,
+          "y": 0
+        },
+        {
+          "layer": "near",
+          "depth": 0.85,
+          "x": -18.36,
+          "y": 0
+        },
+        {
+          "layer": "front",
+          "depth": 1,
+          "x": -21.599999999999998,
+          "y": 0
+        }
+      ],
+      "animations": 10,
+      "caption": "荷叶田田，荷花初开，芦苇轻摇——夏天从这一朵开始。"
+    }
+  ]
+}

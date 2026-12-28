@@ -1,0 +1,155 @@
+# Verification run — 2026-12-28T08:07:24Z — MINGW64_NT-10.0-19045, Node v24.18.0, npm 11.16.0
+
+## 1. Scene files: size budget, stroke coverage, token colours, safe area
+ok   public/scenes/scene_lichun.svg copied from 02_inputs (28636 bytes)
+ok   public/scenes/scene_guyu.svg copied from 02_inputs (23900 bytes)
+ok   public/scenes/scene_lixia.svg copied from 02_inputs (17583 bytes)
+ok   scene_lichun.svg 28636 bytes (limit 40960)
+ok   scene_guyu.svg 23900 bytes (limit 40960)
+ok   scene_lixia.svg 17583 bytes (limit 40960)
+all scenes within the 40 KB budget
+ok   scene_lichun.svg: 60 paths = 53 strokes + 7 washes; 60 carry beat + pathLength + dasharray (100.0%); widths outside 2/3/4: 0
+ok   scene_guyu.svg: 59 paths = 56 strokes + 3 washes; 59 carry beat + pathLength + dasharray (100.0%); widths outside 2/3/4: 0
+ok   scene_lixia.svg: 46 paths = 43 strokes + 3 washes; 46 carry beat + pathLength + dasharray (100.0%); widths outside 2/3/4: 0
+every path takes part in the stroke drawing
+ok   scene_lichun.svg: 8 colours, outside tokens: none
+ok   scene_guyu.svg: 8 colours, outside tokens: none
+ok   scene_lixia.svg: 7 colours, outside tokens: none
+tokens: ink #2B2B2B, paper #F6F1E7, accents #7FB069 / #5B8DB8 / #E07A5F, neutrals #E3DBCB / #C9BEA8
+only token colours used
+ok   scene_lichun.svg 茶寮: x 947..1153, y 640..796 (safe x 430..1170, y 60..900)
+ok   scene_lichun.svg 新茶枝: x 519..966, y 518..960 (safe x 430..1170, y 60..900)
+ok   scene_lichun.svg 两只飞鸟: x 770..922, y 189..242 (safe x 430..1170, y 60..900)
+ok   scene_guyu.svg 茶桌: x 714..1130, y 640..940 (safe x 430..1170, y 60..900)
+ok   scene_guyu.svg 石钵: x 499..701, y 724..864 (safe x 430..1170, y 60..900)
+ok   scene_guyu.svg 红灯笼: x 904..985, y 266..470 (safe x 430..1170, y 60..900)
+ok   scene_guyu.svg 茶的热气: x 846..883, y 558..668 (safe x 430..1170, y 60..900)
+ok   scene_guyu.svg 檐水: x 437..1003, y 218..308 (safe x 430..1170, y 60..900)
+ok   scene_lixia.svg 荷叶: x 437..793, y 706..960 (safe x 430..1170, y 60..900)
+ok   scene_lixia.svg 荷花: x 868..1028, y 596..960 (safe x 430..1170, y 60..900)
+ok   scene_lixia.svg 芦苇: x 1011..1162, y 446..960 (safe x 430..1170, y 60..900)
+ok   scene_lixia.svg 蜻蜓: x 634..766, y 360..405 (safe x 430..1170, y 60..900)
+12 subjects inside the safe area
+
+## 2. npm ci, unit tests, typecheck, build
+added 12 packages in 2s
+$ npm test
+✔ each scene is at most 40 KB and the copy shipped with the site is byte-identical (1.245ms)
+✔ scenes are reproducible: running the generator again writes byte-identical files (90.1715ms)
+✔ each scene declares the shared canvas, a title, a description, its seasonal accent and the paper grain (0.9909ms)
+✔ each scene has the four parallax layers in order, with the depth, ink and stroke width of the tokens (0.7627ms)
+✔ every path takes part in the stroke drawing: beat 1-12, pathLength 1, dasharray 1, width from the three tiers (0.4603ms)
+✔ each scene draws exactly its own four beats, and all 12 beats are used (0.1971ms)
+✔ the micro-motion vocabulary covers at least eight kinds, every loop group is named (0.2257ms)
+✔ every subject stays inside the safe area (x range and top edge) so the 1:1 crop never cuts it (1.6893ms)
+✔ only token colours appear in the scenes (0.331ms)
+✔ bbox follows Béziers and relative commands, and translate() groups (0.3485ms)
+✔ the storyboard is structurally valid: 3 scenes, 12 numbered beats, contiguous, ending at STORY_END (2.7134ms)
+✔ validation reports gaps, wrong numbering, missing captions and the wrong scene count (0.3261ms)
+✔ draw progress is 0 before the beat, eases to 1 by its end, and respects the stagger (0.2051ms)
+✔ beatAt returns the beat on screen, its local progress, and clamps outside the story (0.1867ms)
+✔ scroll drift is zero mid-scene, horizontal only, and moves near layers further than far ones (0.4128ms)
+✔ the enter / exit lag leaves far layers behind near ones and vanishes once the stage is pinned (0.1089ms)
+✔ scene progress is 0 at the top of the section, 1 at its end, and clamped beyond (0.0971ms)
+✔ pointer parallax scales with depth and is disabled under reduced motion (0.1066ms)
+✔ story progress runs half a viewport ahead of the section and travel is 1 before entry, 0 while pinned, 1 after exit (0.2356ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 266.1631
+$ npm run typecheck
+typecheck: ok
+$ npm run build
+dist/index.html                  4.20 kB │ gzip: 1.81 kB
+dist/assets/index-sMeu4nPs.css   7.67 kB │ gzip: 2.56 kB
+dist/assets/index-DMfUjRQn.js   13.36 kB │ gzip: 6.05 kB
+✓ built in 148ms
+
+## 3. Functional checks in headless Chromium (05_verification/scripts/checks.mjs)
+ok   F01 strokes appear in storyboard order (beat 1 → 2 → 3, nothing of later beats) — {"p01":{"1":[0.846969,0.6372610000000001,0,0.29152500000000003],"2":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"3":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"4":[0,0,0,0,0,0,0,0,0,0,0,0,0]},"p032":{"beat1":[1,1,1,1],"beat2partial":12},"p055":{"beat4":[0,0,0,0,0,0,0,0,0,0,0,0,0]}}
+ok   F01b mid-beat, some strokes are partially drawn (eased, not popping) — {"partialStrokes":10}
+ok   F01c strokes and washes of a later beat stay invisible until it starts — {"lateFill":true,"hiddenLate":true}
+ok   F02 while the stage travels in, the far layer trails behind the near one; nothing trails once pinned — {"entering":{"far":48,"mid":30,"near":9.000000000000002,"front":0},"pinned":[0,0,0,0]}
+ok   F02b scrolling on moves near layers further right than far ones (depth-scaled drift) — {"depth":[0.2,0.5,0.85,1],"dx":[21.6,54,91.79999999999998,108]}
+ok   F02c pointer parallax: pointer left of centre shifts far layers less than near ones, all negative — {"dx":[-2.4000000000000004,-6,-10.200000000000003,-12]}
+ok   F03 at least four kinds of micro-motion run while the stage is on screen — ["rain-fall","sway","ripple-out","steam-rise","drip"]
+ok   F03b micro-motion is paused when the stage leaves the screen — {"runningOffScreen":0}
+ok   F09 near strokes boil through three frames at 8 fps (7–9 changes per second); far strokes never move — {"nearFrames":3,"farFrames":1,"changesIn1s":8}
+ok   F04 replay restarts from an empty frame and completes every stroke in 4300 ms ± 60 — {"maxProgressRightAfterClick":"0.043","replayDoneMs":4316,"complete":"60/60"}
+ok   F05 skip scrolls to the finished picture (progress 1, every stroke complete) — {"beforeSkip":0.35,"afterSkip":{"progress":1,"complete":60,"strokes":60}}
+ok   F07 Tab reaches the scene links; Enter on the third link jumps to scene 3, focuses it and updates the hash — {"link":"03立夏 · 溪桥荷风","focusedSection":"scene-3","hash":"#scene=3","progress":1,"inView":true}
+ok   F08 a shared link #scene=2 opens with scene 2 finished, pinned and focused — {"progress":1,"complete":59,"strokes":59,"top":-0.4375,"focused":"scene-2"}
+ok   F10 the caption band sits below the frame (no overlap) at a readable size in every scene — [{"frameBottom":-2836,"captionTop":-2836,"captionFontSize":16.32},{"frameBottom":764,"captionTop":764,"captionFontSize":16.32},{"frameBottom":1664,"captionTop":1664,"captionFontSize":16.32}]
+ok   F13 line weights in the page are the three token tiers (far / mid / near) — {"strokeWidthPx":[2,3,4,4]}
+ok   F11 1:1 mode renders a square frame and keeps every subject inside the visible centre (no crop) — {"width":764,"height":764,"pressed":"true","visible":[350,1250],"subjects":[["茶桌",711,1132],["石钵",499,701],["红灯笼",904,990],["茶的热气",846,883],["檐水",437,1003]],"inside":true}
+ok   F12 the page paints the feTurbulence paper grain (visible alpha variation) — {"hasTurbulence":true,"meanAlpha":11.47,"stdAlpha":2.84}
+ok   F06 reduced motion: no running animation, strokes never boil, layers untransformed, stage not sticky — {"running":0,"dStable":true,"position":"static","scrollHeight":4006}
+ok   F06b reduced motion: every scene is fully drawn without scrolling and lists its four beats as text — [{"complete":"60/60","lists":4,"transforms":[true,true,true,true]},{"complete":"59/59","lists":4,"transforms":[true,true,true,true]},{"complete":"46/46","lists":4,"transforms":[true,true,true,true]}]
+ok   F15 exactly three scenes with twelve beats between them — {"scenes":3}
+ok   Q05 external requests: none — {"requests":["/index.html","/assets/index-DMfUjRQn.js","/assets/index-sMeu4nPs.css","/scenes/scene_lichun.svg","data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1600'%20height%3D'900'%3E%3Cfilter%20id%3D'p'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%3E%3CfeTurbulence%20type%3D'fractalNoise'%20baseFrequency%3D'0.9'%20numOctaves%3D'2'%20seed%3D'7'%2F%3E%3CfeColorMatrix%20type%3D'matrix'%20values%3D'0%200%200%200%200.420%200%200%200%200%200.361%200%200%200%200%200.278%200%200%200%200.09%200'%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D'1600'%20height%3D'900'%20filter%3D'url(%23p)'%2F%3E%3C%2Fsvg%3E","/scenes/scene_guyu.svg","/scenes/scene_lixia.svg","/index.html?case=hash","/assets/index-DMfUjRQn.js","/assets/index-sMeu4nPs.css","/scenes/scene_lichun.svg","data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1600'%20height%3D'900'%3E%3Cfilter%20id%3D'p'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%3E%3CfeTurbulence%20type%3D'fractalNoise'%20baseFrequency%3D'0.9'%20numOctaves%3D'2'%20seed%3D'7'%2F%3E%3CfeColorMatrix%20type%3D'matrix'%20values%3D'0%200%200%200%200.420%200%200%200%200%200.361%200%200%200%200%200.278%200%200%200%200.09%200'%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D'1600'%20height%3D'900'%20filter%3D'url(%23p)'%2F%3E%3C%2Fsvg%3E","/scenes/scene_guyu.svg","/scenes/scene_lixia.svg","/index.html?case=reduced","/assets/index-DMfUjRQn.js","/assets/index-sMeu4nPs.css","/scenes/scene_lichun.svg","data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1600'%20height%3D'900'%3E%3Cfilter%20id%3D'p'%20x%3D'0'%20y%3D'0'%20width%3D'100%25'%20height%3D'100%25'%3E%3CfeTurbulence%20type%3D'fractalNoise'%20baseFrequency%3D'0.9'%20numOctaves%3D'2'%20seed%3D'7'%2F%3E%3CfeColorMatrix%20type%3D'matrix'%20values%3D'0%200%200%200%200.420%200%200%200%200%200.361%200%200%200%200%200.278%200%200%200%200.09%200'%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D'1600'%20height%3D'900'%20filter%3D'url(%23p)'%2F%3E%3C%2Fsvg%3E","/scenes/scene_guyu.svg","/scenes/scene_lixia.svg"],"external":[]}
+ok   LOG console errors / failed requests — []
+22/22 checks passed → 05_verification/capture/checks.json
+
+## 4. Frame rate while scrolling (05_verification/scripts/measure.mjs)
+{"browser":"Chrome/159.0.8154.113","viewport":[1440,900],"speedPxPerSec":1200,"scrollSpanPx":9900,"scrolling":{"frames":818,"durationMs":8250,"fps":99.2,"medianMs":10,"p95Ms":10.1,"longestMs":29.9,"framesOver25ms":1,"framesOver50ms":0},"idleScene2":{"frames":200,"durationMs":2000,"fps":100,"medianMs":10,"p95Ms":10.1,"longestMs":10.2,"framesOver25ms":0,"framesOver50ms":0},"pass":{"scrollingAtLeast55fps":true}}
+
+## 5. LCP, network log, screenshots at ten scroll positions (05_verification/scripts/capture.mjs)
+capture 1440: browser Chrome/159.0.8154.113, first render 129 ms, LCP 100 ms (h1, 80550 px²), FCP 100 ms, requests 7 (external 0), console errors 0
+  hero            scrollY     0  progress 0  beat 1 日出  strokes 0/0 drawn… 0 complete  loops 3
+  scene1_beat2    scrollY   994  progress 0.32  beat 2 远山  strokes 4/16 drawn… 4 complete  loops 3
+  scene1_beat3    scrollY  1615  progress 0.55  beat 3 梯田  strokes 26/38 drawn… 26 complete  loops 3
+  scene1_done     scrollY  2830  progress 1  beat 4 新芽  strokes 60/60 drawn… 60 complete  loops 3
+  scene2_beat6    scrollY  4594  progress 0.32  beat 6 檐下  strokes 13/23 drawn… 13 complete  loops 15
+  scene2_beat7    scrollY  5215  progress 0.55  beat 7 一杯茶  strokes 36/44 drawn… 36 complete  loops 15
+  scene2_done     scrollY  6430  progress 1  beat 8 涟漪  strokes 59/59 drawn… 59 complete  loops 15
+  scene3_beat10   scrollY  8194  progress 0.32  beat 10 石桥  strokes 7/10 drawn… 7 complete  loops 10
+  scene3_beat11   scrollY  8815  progress 0.55  beat 11 溪水  strokes 15/22 drawn… 15 complete  loops 10
+  scene3_done     scrollY 10030  progress 1  beat 12 荷风  strokes 46/46 drawn… 46 complete  loops 10
+capture 1440_reduced: browser Chrome/159.0.8154.113, first render 120 ms, LCP 108 ms (h1, 80550 px²), FCP 108 ms, requests 7 (external 0), console errors 0
+  hero            scrollY     0  progress 1  beat 4 新芽  strokes 60/60 drawn… 60 complete  loops 0
+  scene1_beat2    scrollY   568  progress 1  beat 4 新芽  strokes 60/60 drawn… 60 complete  loops 0
+  scene1_beat3    scrollY   568  progress 1  beat 4 新芽  strokes 60/60 drawn… 60 complete  loops 0
+  scene1_done     scrollY   568  progress 1  beat 4 新芽  strokes 60/60 drawn… 60 complete  loops 0
+  scene2_beat6    scrollY  1467  progress 1  beat 8 涟漪  strokes 59/59 drawn… 59 complete  loops 0
+  scene2_beat7    scrollY  1467  progress 1  beat 8 涟漪  strokes 59/59 drawn… 59 complete  loops 0
+  scene2_done     scrollY  1467  progress 1  beat 8 涟漪  strokes 59/59 drawn… 59 complete  loops 0
+  scene3_beat10   scrollY  2367  progress 1  beat 12 荷风  strokes 46/46 drawn… 46 complete  loops 0
+  scene3_beat11   scrollY  2367  progress 1  beat 12 荷风  strokes 46/46 drawn… 46 complete  loops 0
+  scene3_done     scrollY  2367  progress 1  beat 12 荷风  strokes 46/46 drawn… 46 complete  loops 0
+capture 1440_square: browser Chrome/159.0.8154.113, first render 134 ms, LCP 112 ms (h1, 80550 px²), FCP 112 ms, requests 7 (external 0), console errors 0
+  hero            scrollY     0  progress 0  beat 1 日出  strokes 0/0 drawn… 0 complete  loops 3
+  scene1_beat2    scrollY   994  progress 0.32  beat 2 远山  strokes 4/16 drawn… 4 complete  loops 3
+  scene1_beat3    scrollY  1615  progress 0.55  beat 3 梯田  strokes 26/38 drawn… 26 complete  loops 3
+  scene1_done     scrollY  2830  progress 1  beat 4 新芽  strokes 60/60 drawn… 60 complete  loops 3
+  scene2_beat6    scrollY  4594  progress 0.32  beat 6 檐下  strokes 13/23 drawn… 13 complete  loops 15
+  scene2_beat7    scrollY  5215  progress 0.55  beat 7 一杯茶  strokes 36/44 drawn… 36 complete  loops 15
+  scene2_done     scrollY  6430  progress 1  beat 8 涟漪  strokes 59/59 drawn… 59 complete  loops 15
+  scene3_beat10   scrollY  8194  progress 0.32  beat 10 石桥  strokes 7/10 drawn… 7 complete  loops 10
+  scene3_beat11   scrollY  8815  progress 0.55  beat 11 溪水  strokes 15/22 drawn… 15 complete  loops 10
+  scene3_done     scrollY 10030  progress 1  beat 12 荷风  strokes 46/46 drawn… 46 complete  loops 10
+
+## 6. Still images: standalone scenes, storyboard sheet, demo animation, concept / layout boards
+rendered lichun -> 05_verification/screenshots/scene_lichun_static.png
+rendered guyu -> 05_verification/screenshots/scene_guyu_static.png
+rendered lixia -> 05_verification/screenshots/scene_lixia_static.png
+browser: Chrome/159.0.8154.113
+{"outPng":"05_verification/screenshots/storyboard_12_beats.png","cells":["1:1/60","2:12/60","3:31/60","4:51/60","5:2/59","6:16/59","7:39/59","8:51/59","9:1/46","10:9/46","11:17/46","12:24/46"],"board":[1560,1638]}
+{"outPng":"05_verification/demo/demo_scene1_replay.png","frames":38,"size":"600x375","grain":false,"bytes":1443709,"avgDelayMs":161}
+wrote 02_inputs/mockups/concept_lichun.png
+wrote 02_inputs/mockups/concept_guyu.png
+wrote 02_inputs/mockups/concept_lixia.png
+wrote 02_inputs/mockups/scene_three.png
+wrote 02_inputs/mockups/narrative.png
+browser: Chrome/159.0.8154.113
+
+## 7. dist/ shipped with the repository
+93dd1c9eebc43078f09fba799f577d2e5dbe4e6ea9c3346ffb2c7cdff341cb1a *dist/assets/index-DMfUjRQn.js
+4e72d1448906f291508975952c4589b3795cac8e984661cffaca1fed0473e371 *dist/assets/index-sMeu4nPs.css
+b7b8fcf5be8939e25926083739df8a91bdcaa4e7f83171e35f0b0e42415f8b18 *dist/index.html
+96d5043608b5dde0251b337d2f95b1f1a4a5899cb3d1ee84884086ed98157ca3 *dist/scenes/scene_guyu.svg
+b72fb5d0b01ccef65ee6f390289ea9dfd43baae41620c4c29cbd548899e8f212 *dist/scenes/scene_lichun.svg
+44fbd7a1664529b26e75c8890743e9c113b18616246e6f7b56b4a8f099963347 *dist/scenes/scene_lixia.svg

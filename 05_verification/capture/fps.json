@@ -1,0 +1,32 @@
+{
+  "browser": "Chrome/159.0.8154.113",
+  "viewport": [
+    1440,
+    900
+  ],
+  "speedPxPerSec": 1200,
+  "scrollSpanPx": 9900,
+  "scrolling": {
+    "frames": 818,
+    "durationMs": 8250,
+    "fps": 99.2,
+    "medianMs": 10,
+    "p95Ms": 10.1,
+    "longestMs": 29.9,
+    "framesOver25ms": 1,
+    "framesOver50ms": 0
+  },
+  "idleScene2": {
+    "frames": 200,
+    "durationMs": 2000,
+    "fps": 100,
+    "medianMs": 10,
+    "p95Ms": 10.1,
+    "longestMs": 10.2,
+    "framesOver25ms": 0,
+    "framesOver50ms": 0
+  },
+  "pass": {
+    "scrollingAtLeast55fps": true
+  }
+}

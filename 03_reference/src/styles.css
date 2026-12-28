@@ -1,0 +1,170 @@
+/* 春山茶事 · 节气叙事页 — page styles.
+   Tokens (ink, paper, accents, neutrals) mirror 02_inputs/tokens.json; the paper grain is set as --grain by
+   src/ui/paper.ts from 02_inputs/paper_texture.json. All micro-motion lives here as CSS keyframes; the SVG
+   scene files stay pure data. */
+
+:root {
+  --ink: #2b2b2b;
+  --paper: #f6f1e7;
+  --mist: #e3dbcb;
+  --stone: #c9bea8;
+  --spring: #7fb069;
+  --rain: #5b8db8;
+  --summer: #e07a5f;
+  --rule: rgba(43, 43, 43, 0.32);
+  --soft: rgba(43, 43, 43, 0.62);
+  --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+  --grain: none;
+  --caption-h: 8.5rem;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.6; scroll-behavior: auto; }
+body { margin: 0; -webkit-font-smoothing: antialiased; }
+/* Paper grain over the whole page, so frames of any aspect ratio blend into the sheet. */
+body::before { content: ""; position: fixed; inset: 0; z-index: 50; pointer-events: none; background-image: var(--grain); background-size: 1600px 900px; }
+a { color: inherit; }
+code { font: 0.9em/1.4 ui-monospace, Consolas, monospace; }
+button { font: inherit; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 60; padding: .6rem 1rem; background: var(--ink); color: var(--paper); border-radius: 0 0 .5rem .5rem; text-decoration: none; transition: top .2s; }
+.skip:focus { top: 0; }
+
+/* ---- hero ------------------------------------------------------------------------------------------ */
+.hero { min-height: 62vh; padding: 13vh 6vw 5vh; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 2rem 3rem; }
+.brand { margin: 0 0 1rem; font: 500 .85rem/1 var(--sans); letter-spacing: .32em; color: var(--soft); }
+h1 { margin: 0 0 1.2rem; font: 700 clamp(2.8rem, 7vw, 5.4rem) / 1.08 var(--serif); letter-spacing: .02em; }
+.lede { margin: 0 0 2.2rem; max-width: 36em; font: 400 clamp(1rem, 1.4vw, 1.2rem) / 1.75 var(--serif); color: var(--soft); }
+.scene-nav { display: flex; flex-wrap: wrap; gap: .6rem 2.4rem; font: 500 1.05rem/1 var(--serif); }
+.scene-nav a { display: inline-flex; align-items: baseline; gap: .6rem; padding: .55rem 0; text-decoration: none; border-bottom: 2px solid transparent; transition: border-color .2s; }
+.scene-nav a:hover { border-bottom-color: var(--ink); }
+.scene-nav .num { font: 400 .8rem/1 var(--sans); letter-spacing: .1em; color: var(--soft); }
+.hint { margin: 1.4rem 0 0; font-size: .82rem; color: var(--soft); }
+.frame-switch { display: flex; align-items: center; gap: .4rem; padding-bottom: .6rem; }
+.frame-switch .label { margin-right: .5rem; font-size: .8rem; letter-spacing: .2em; color: var(--soft); }
+.frame-switch button { padding: .45rem .95rem; border: 1.5px solid var(--ink); border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; font-variant-numeric: tabular-nums; }
+.frame-switch button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+
+/* ---- scenes: a tall section, a sticky stage = frame + caption band ---------------------------------- */
+.scene { position: relative; height: 400vh; }
+.scene:focus-visible { outline-offset: -6px; }
+.stage { position: sticky; top: 0; z-index: 1; height: 100vh; display: grid; grid-template-rows: minmax(0, 1fr) auto; background: var(--paper); }
+.frame { position: relative; min-height: 0; overflow: hidden; }
+.frame svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+/* 1:1 frame: the centre square of the scene, nothing outside the safe area is ever cut */
+html[data-frame="square"] .frame { width: auto; aspect-ratio: 1 / 1; justify-self: center; border: 1.5px solid var(--ink); }
+html[data-frame="square"] .stage { background: var(--paper); }
+@media (max-aspect-ratio: 4/5) {
+  .frame { width: 100%; aspect-ratio: 1 / 1; justify-self: center; border: 1.5px solid var(--ink); }
+}
+
+.caption { display: grid; grid-template-columns: 6rem minmax(0, 1fr) auto; align-items: center; gap: 1.2rem 2rem; min-height: var(--caption-h); padding: 1.1rem 5vw 1.3rem; border-top: 1.5px solid var(--ink); }
+.count { margin: 0; font: 700 2.7rem/1 var(--serif); font-variant-numeric: tabular-nums; }
+.count .total { margin-left: .15rem; font: 400 1rem/1 var(--serif); color: var(--soft); }
+.beat h2 { margin: 0 0 .15rem; font: 500 .78rem/1.3 var(--sans); letter-spacing: .22em; color: var(--soft); }
+.beat-title { margin: 0 0 .1rem; font: 700 1.45rem/1.3 var(--serif); }
+.beat-text { margin: 0; max-width: 34em; font: 400 1.02rem/1.65 var(--serif); }
+.beat-title, .beat-text { transition: opacity .32s ease, transform .32s ease; }
+.beat.is-out .beat-title, .beat.is-out .beat-text { opacity: 0; transform: translateY(6px); }
+.controls { display: flex; gap: .6rem; }
+.controls button { padding: .5rem 1.1rem; border: 1.5px solid var(--ink); border-radius: 999px; background: transparent; color: var(--ink); cursor: pointer; white-space: nowrap; transition: background .15s, color .15s; }
+.controls button:hover { background: var(--ink); color: var(--paper); }
+.stage.is-replaying .controls button[data-replay] { background: var(--ink); color: var(--paper); }
+
+.foot { padding: 10vh 6vw 12vh; font: 400 .95rem/1.8 var(--serif); color: var(--soft); }
+.foot p { margin: 0 0 .4rem; }
+
+/* ---- micro-motion: CSS keyframes on <g class="loop …"> groups; they run only while the stage is on screen ---- */
+/* The animation shorthand below resets play-state, so the pause rule comes last and wins. */
+.stage:not(.is-active) :is(.loop, .loop > *) { animation-play-state: paused !important; }
+
+/* 云：缓慢左右漂移 */
+.loop.drift { animation: drift 26s ease-in-out infinite alternate; }
+.loop.drift.slow { animation-duration: 34s; }
+@keyframes drift { from { transform: translateX(-26px); } to { transform: translateX(26px); } }
+
+/* 鸟：横穿天空，带一点起伏，首尾淡入淡出 */
+.loop.fly { animation: fly 22s linear infinite; }
+@keyframes fly {
+  0% { transform: translate(-150px, 0); opacity: 0; }
+  8% { opacity: 1; }
+  30% { transform: translate(30px, -16px); }
+  60% { transform: translate(150px, 6px); }
+  92% { opacity: 1; }
+  100% { transform: translate(300px, -12px); opacity: 0; }
+}
+
+/* 雨：四组雨丝错开下落 */
+.loop.rain > path { animation: rain-fall 1.3s linear infinite; }
+.loop.rain > path:nth-child(2) { animation-delay: -.32s; }
+.loop.rain > path:nth-child(3) { animation-delay: -.65s; }
+.loop.rain > path:nth-child(4) { animation-delay: -.97s; }
+@keyframes rain-fall {
+  0% { transform: translateY(-60px); opacity: 0; }
+  20%, 80% { opacity: 1; }
+  100% { transform: translateY(220px); opacity: 0; }
+}
+
+/* 热气：升起并淡出 */
+.loop.steam > path { animation: steam-rise 2.8s ease-out infinite; }
+@keyframes steam-rise { 0% { transform: translateY(0); opacity: 0; } 25% { opacity: .9; } 100% { transform: translateY(-54px); opacity: 0; } }
+
+/* 涟漪：从中心扩散 */
+.loop.ripple > path { transform-box: fill-box; transform-origin: 50% 50%; animation: ripple-out 2.7s ease-out infinite; }
+@keyframes ripple-out { 0% { transform: scale(.35); opacity: .9; } 100% { transform: scale(1.9); opacity: 0; } }
+
+/* 水纹：左右缓推 */
+.loop.wave > path { animation: wave 5s ease-in-out infinite alternate; }
+@keyframes wave { from { transform: translateX(-12px); } to { transform: translateX(12px); } }
+
+/* 摇曳：竹叶、荷花、灯笼、芦苇（轴心写在每个组的 style 里） */
+.loop.sway { transform-box: view-box; animation: sway 4.2s ease-in-out infinite alternate; }
+.loop.sway.slow { animation-duration: 5.6s; }
+@keyframes sway { from { transform: rotate(-1.4deg); } to { transform: rotate(1.4deg); } }
+
+/* 檐水：滴落（每滴的下落距离写在 --fall 里） */
+.loop.drip > path { animation: drip 2.4s cubic-bezier(.55, 0, 1, .6) infinite; }
+@keyframes drip {
+  0%, 12% { transform: translateY(0); opacity: 0; }
+  18% { opacity: 1; }
+  68% { opacity: 1; }
+  74%, 100% { transform: translateY(var(--fall)); opacity: 0; }
+}
+
+/* 蜻蜓：悬停、冲刺、再悬停 */
+.loop.dart { animation: dart 9s ease-in-out infinite; }
+@keyframes dart {
+  0%, 18% { transform: translate(0, 0); }
+  32% { transform: translate(130px, -46px); }
+  46%, 58% { transform: translate(170px, -30px); }
+  74% { transform: translate(60px, 30px); }
+  100% { transform: translate(0, 0); }
+}
+
+/* ---- reduced motion: static narrative version ------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  .loop, .loop > * { animation: none !important; }
+  .beat-title, .beat-text, .scene-nav a { transition: none; }
+}
+html[data-motion="reduced"] .scene { height: auto; }
+html[data-motion="reduced"] .stage { position: static; height: auto; grid-template-rows: auto auto; }
+html[data-motion="reduced"] .frame { aspect-ratio: 16 / 9; }
+html[data-motion="reduced"] .caption { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+html[data-motion="reduced"] .controls, html[data-motion="reduced"] .count { display: none; }
+html[data-motion="reduced"] .loop, html[data-motion="reduced"] .loop > * { animation: none !important; }
+.beats { display: grid; gap: .55rem; margin: .6rem 0 0; padding: 0; list-style: none; counter-reset: beat; }
+.beats li { display: grid; grid-template-columns: 2.2rem 6.5rem minmax(0, 1fr); gap: 1rem; align-items: baseline; font: 400 1rem/1.6 var(--serif); }
+.beats li::before { counter-increment: beat; content: counter(beat, decimal-leading-zero); font: 400 .8rem/1 var(--sans); letter-spacing: .1em; color: var(--soft); }
+.beats b { font: 700 1.05rem/1.4 var(--serif); }
+
+@media (max-width: 720px) {
+  :root { --caption-h: 7.5rem; }
+  .hero { grid-template-columns: minmax(0, 1fr); padding-top: 9vh; }
+  .caption { grid-template-columns: 4rem minmax(0, 1fr); padding: .9rem 5vw 1rem; }
+  .count { font-size: 2rem; }
+  .controls { grid-column: 2; justify-content: flex-start; }
+  .beat-text { font-size: .98rem; }
+}
