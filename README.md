@@ -35,6 +35,8 @@ npx serve dist                   # 打开 http://localhost:3000
 
 向下滚动即可。Tab 到首屏的场景链接按回车可直达；右上角切换 16:9 / 1:1 画幅；系统开启"减少动态效果"时自动变为静态叙事版。
 
+在线演示（与 `03_reference/dist/` 相同的构建）：<https://pueant.github.io/clawhunt-11841-hand-drawn-svg-story/>
+
 ## 目录
 
 | 目录 | 内容 |
